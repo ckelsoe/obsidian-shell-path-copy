@@ -70,6 +70,7 @@
 		"type-coverage-core": {
 			"minimatch": "^11.0.8"
 		},
-		"zod": "^4.6.6"
+		"zod": "^4.6.6",
+		"cross-spawn": "^7.1.0"
 	}
 }
